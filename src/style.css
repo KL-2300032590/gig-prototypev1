@@ -1,0 +1,161 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: black;
+}
+
+/* Layout */
+.app {
+  height: 100vh;
+  color: white;
+  background: linear-gradient(135deg, #020617, #0f172a, #000);
+}
+
+.layout {
+  display: flex;
+  height: calc(100% - 30px);
+}
+
+.map {
+  width: 70%;
+}
+
+.panel {
+  width: 30%;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
+}
+
+/* Banner */
+.banner {
+  background: #fa5a15;
+  color: black;
+  font-size: 12px;
+  padding: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: marquee 20s linear infinite;
+
+}
+
+@keyframes marquee {
+  0% { transform: translateX(100%) }
+  100% { transform: translateX(-100%) }
+}
+
+/* Cards */
+.card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+/* Typography */
+.title {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #94a3b8;
+}
+
+.epi {
+  font-size: 32px;
+  color: #00f5d4;
+}
+
+.sub {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Feed */
+.feed-item {
+  display: flex;
+  gap: 6px;
+  font-size: 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding: 4px 0;
+}
+
+.time {
+  color: #22c55e;
+}
+
+.text {
+  color: #e2e8f0;
+}
+
+.alert {
+  color: #f87171;
+  font-weight: bold;
+}
+
+.bar {
+  margin-top: 8px;
+}
+
+.progress {
+  height: 6px;
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress div {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #facc15, #ef4444);
+}
+.dashboard-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #e2e8f0;
+}
+
+.insight {
+  color: #38bdf8;
+  font-weight: 500;
+}
+
+.highlight {
+  color: #22c55e;
+}
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(0,255,200,0.2);
+}
+
+.map {
+  width: 70%;
+  height: 100vh; /* 🔥 THIS IS IMPORTANT */
+  position: relative;
+}
+
+.map-overlay {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+  background: rgba(0,0,0,0.6);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.map-footer {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  z-index: 1000;
+  background: rgba(0,0,0,0.6);
+  padding: 8px;
+  border-radius: 10px;
+}
